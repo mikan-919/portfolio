@@ -57,7 +57,7 @@
     "id": "10",
     "date": "2026-10-15",
     "title": "hibana",
-    "desc": "依存型・Z3で証明する細分化型・代数的効果を持つ静的型付け言語をRustで開発。JavaScriptとCのバックエンドを実装。"
+    "desc": "依存型・Z3で証明する細分化型・代数的効果を持つ静的型付け言語をRustで開発。JavaScript・C・WebAssemblyのバックエンドを実装。"
   },
   {
     "id": "11",
@@ -76,5 +76,17 @@
     "date": "2026-11-09",
     "title": "shiro",
     "desc": "複数のエージェントが非同期に会話へ参加する、Bun製のローカルAIチャット／コーディングエージェントを開発。"
+  },
+  {
+    "id": "14",
+    "date": "2026-11-20",
+    "title": "hypharness Rebuild",
+    "desc": "hypharnessをGoで作り直し、GPU 1枚でLLMのアーキテクチャと学習法の研究を複数のエージェントが自動で進める構成に変更。"
+  },
+  {
+    "id": "15",
+    "date": "2026-11-21",
+    "title": "octoling",
+    "desc": "Inkling-2 Miniの文章部分を16 GBのGPU 1枚で動かす推論エンジンをRustとCUDAで開発。OpenAI互換APIと投機的デコードを実装。"
   }
 ]
