@@ -1,7 +1,8 @@
 ---
 import { getCollection } from 'astro:content'
 
-// 経歴を古い順に並べる。PC では横一列、モバイルでは縦に積み、日付と題を1行に、説明を1行に詰める(dark 面に置く前提の配色)。
+// 経歴を古い順に並べる。PC では横一列で、収まらない分は横にスクロールする(最初は最新の端を見せる)。
+// モバイルでは縦に積み、日付と題を1行に、説明を1行に詰める(dark 面に置く前提の配色)。
 const raw = await getCollection('timeline')
 const items = raw.map((e) => e.data).sort((a, b) => a.date.localeCompare(b.date))
 
@@ -12,24 +13,51 @@ function formatDate(rawDate: string): string {
 }
 ---
 
-<ol
-  class="relative grid gap-3 before:absolute before:inset-y-1 before:left-[4px] before:w-px before:bg-lp-dark-muted/40 lg:grid-cols-[repeat(var(--count),minmax(0,1fr))] lg:gap-0 lg:before:inset-x-0 lg:before:top-[5px] lg:before:bottom-auto lg:before:h-px lg:before:w-auto"
-  style={`--count: ${items.length}`}
->
-  {
-    
-    items.map((item, index) => (
-      <li class="relative pl-7 lg:pl-0 lg:pr-5 lg:pt-8">
-        <span
-          class={`absolute left-0 top-1.5 size-2.5 rotate-45 lg:top-0 ${index === items.length - 1 ? 'bg-lp-highlight' : 'bg-lp-dark-text'}`}
-          aria-hidden="true"
-        />
-        <div class="flex items-baseline gap-3 lg:block">
-          <span class="block shrink-0 font-mono text-[11px] text-lp-dark-muted">{formatDate(item.date)}</span>
-          <h3 class="font-display text-base leading-tight text-lp-dark-text lg:mt-1 lg:text-lg">{item.title}</h3>
-        </div>
-        <p class="mt-1 text-xs leading-relaxed text-lp-dark-muted line-clamp-1 lg:line-clamp-none">{item.desc}</p>
-      </li>
-    ))
-  }
-</ol>
+<div data-timeline-scroll class="lg:overflow-x-auto lg:pb-4">
+  <ol
+    class="relative grid gap-3 before:absolute before:inset-y-1 before:left-[4px] before:w-px before:bg-lp-dark-muted/40 lg:w-max lg:grid-cols-[repeat(var(--count),15rem)] lg:gap-0 lg:before:inset-x-0 lg:before:top-[5px] lg:before:bottom-auto lg:before:h-px lg:before:w-auto"
+    style={`--count: ${items.length}`}
+  >
+    {
+      items.map((item, index) => (
+        <li class="relative pl-7 lg:pl-0 lg:pr-5 lg:pt-8">
+          <span
+            class={`absolute left-0 top-1.5 size-2.5 rotate-45 lg:top-0 ${index === items.length - 1 ? 'bg-lp-highlight' : 'bg-lp-dark-text'}`}
+            aria-hidden="true"
+          />
+          <div class="flex items-baseline gap-3 lg:block">
+            <span class="block shrink-0 font-mono text-[11px] text-lp-dark-muted">{formatDate(item.date)}</span>
+            <h3 class="font-display text-base leading-tight text-lp-dark-text lg:mt-1 lg:text-lg">{item.title}</h3>
+          </div>
+          <p class="mt-1 text-xs leading-relaxed text-lp-dark-muted line-clamp-1 lg:line-clamp-none">{item.desc}</p>
+        </li>
+      ))
+    }
+  </ol>
+</div>
+
+<script>
+  // 縦のホイールを横スクロールに変える。端まで来たら止めずに、画面送り(src/lib/pager.ts)へ渡す。
+  // 横スワイプも画面送りに取られないよう、pointerdown を pager へ伝えない。
+  document.addEventListener('astro:page-load', () => {
+    for (const el of document.querySelectorAll<HTMLElement>('[data-timeline-scroll]')) {
+      el.scrollLeft = el.scrollWidth
+      el.addEventListener(
+        'wheel',
+        (event) => {
+          if (event.ctrlKey || el.scrollWidth <= el.clientWidth) return
+          const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY
+          const room = delta > 0 ? el.scrollLeft + el.clientWidth < el.scrollWidth - 1 : el.scrollLeft > 0
+          if (!room) return
+          event.preventDefault()
+          event.stopPropagation()
+          el.scrollLeft += delta
+        },
+        { passive: false },
+      )
+      el.addEventListener('pointerdown', (event) => {
+        if (el.scrollWidth > el.clientWidth) event.stopPropagation()
+      })
+    }
+  })
+</script>
