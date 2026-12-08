@@ -4,27 +4,27 @@ import Flame from "@lucide/astro/icons/flame";
 import OctagonPause from "@lucide/astro/icons/octagon-pause";
 import ShieldCheck from "@lucide/astro/icons/shield-check";
 
-// 「確かめられるものを作る」を、型・権限・計測・止める判断の4つで示す
+// 普段の作り方やスタンスを4つで示す
 const values = [
     {
-        icon: BadgeCheck,
-        title: "Prove with Types",
-        body: "守りたい条件は、実行する前に型で証明します。hibanaでは、値が正であることや添字が範囲内にあることを細分化型で書き、コンパイル時にZ3で証明します。",
+        icon: Flame,
+        title: "Think in Structure",
+        body: "コードを書くこと自体より、「どういう設計や思想なら面白いか」を考えるのが好きです。言語の型システムやランタイムの仕組みなど、構造そのものが主役になる題材をよく触っています。",
     },
     {
         icon: ShieldCheck,
-        title: "Explicit Boundaries",
-        body: "AIエージェントに任せる範囲を、仕組みで区切ります。Orielでは計画の作成を読み取り専用にし、コードの変更には人の承認とリポジトリ側の実行許可の両方を必要にしています。",
+        title: "Build with AI",
+        body: "実装の大部分はAIエージェントに任せています。自分は「何を作るか」「どこに境界線を引くか」を決める役に回り、思いつきを素早く動く形にして試すスタイルです。",
     },
     {
-        icon: Flame,
-        title: "Measure First",
-        body: "最適化は測ってから採否を決めます。irisoutでは差が95%区間で確定しない変更を採用せず、OrielではDurable Objectsの読み取り行数をエージェントに処理ごとに測らせ、実行中の確認の読み取りを約66%減らしました。",
+        icon: BadgeCheck,
+        title: "Try and Observe",
+        body: "頭の中で考えるだけでなく、実際に動かしてどう振る舞うかを確かめます。思った通りにいかなかった点や、測ってみて分かったこと自体を次のアイデアの材料にしています。",
     },
     {
         icon: OctagonPause,
-        title: "Know When to Stop",
-        body: "効果を確かめられない仕組みは続けません。hypharnessは、自己改良の効果を測れなかったことなどから10日で止めました。止めた理由は記事に残しました。設計の判断は、エージェントがADRとして書いています。",
+        title: "Easy to Drop",
+        body: "試してみてピンとこなかったり、続ける意味が薄れたりしたら、深追いせずにやめます。途中で止めたものも失敗ではなく、考えたログとしてそのまま残しています。",
     },
 ];
 ---
