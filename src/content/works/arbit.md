@@ -1,7 +1,7 @@
 ---
 title: "arbit"
 category: "other"
-role: "Design / Development"
+role: "Concept / Design"
 description: "Discordの口論を要約し、合意点と対立点を並べて投稿するスラッシュコマンド。"
 techStack:
     - "typescript"

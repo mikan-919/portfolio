@@ -1,7 +1,7 @@
 ---
 title: "MAZE MAZE"
 category: "game"
-role: "Design / Development"
+role: "Concept / Design"
 description: "同じ迷路を同時に解き、先に正しい線を描いた方が勝つ、ブラウザで遊べるリアルタイム1v1迷路レース。"
 techStack:
     - "typescript"
@@ -24,6 +24,6 @@ isComingSoon: false
 描画中は通過したセルだけをWebSocketで共有し、完成時にはCloudflare Durable Objectsが同じseedから迷路を再生成して経路を検証する。
 迷路のseedは2人が揃うまでクライアントへ送らず、先に正しい経路を提出したプレイヤーをサーバー側で判定する設計にしている。
 
-フロントエンドとWorkerをViteでまとめ、WebSocket Hibernation APIによる接続維持、VitestとPlaywrightによるテスト、GitHub ActionsからCloudflareへの継続的デプロイまで構成している。
+フロントエンドとWorkerをViteでまとめ、WebSocket Hibernation APIによる接続維持、VitestとPlaywrightのテスト、GitHub ActionsからCloudflareへの自動デプロイまで一通り組んである。
 
 [実装を自分で読み解いた記事を読む](/blog/2026-08-29)

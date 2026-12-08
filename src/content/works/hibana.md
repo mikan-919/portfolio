@@ -1,7 +1,7 @@
 ---
 title: "hibana"
 category: "other"
-role: "Language Design / Development"
+role: "Language Design"
 description: "依存型・細分化型・代数的効果を持つ、Rust製の静的型付け言語。"
 techStack:
     - "rust"
@@ -19,4 +19,4 @@ isComingSoon: false
 型検査では依存型の評価に加えて、停止性と正値性も検査する。
 
 実行系としてインタプリタ、JavaScriptバックエンド、Cバックエンドを持つ。
-フォーマッタ、テストランナー、LSPサーバーをCLIに含み、TypeScriptの宣言の読み込みやセルフホストにも取り組んでいる。
+フォーマッタ、テストランナー、LSPサーバーをCLIに含み、TypeScriptの宣言の読み込みやセルフホストも試している。

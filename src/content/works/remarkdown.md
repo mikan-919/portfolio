@@ -1,7 +1,7 @@
 ---
 title: "remarkdown"
 category: "web app"
-role: "Design / Development"
+role: "Concept / Design"
 description: "Markdownの記法とコードブロックを保ちながら、8言語へリアルタイム翻訳できる左右分割エディタ。"
 techStack:
     - "nextjs"

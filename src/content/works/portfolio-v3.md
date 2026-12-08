@@ -1,7 +1,7 @@
 ---
 title: "ポートフォリオサイト v3"
 category: "web site"
-role: "Design / Development"
+role: "Design / Direction"
 description: "このサイトです。モノクロームに柿色を差したtactical UIで、全ページを1画面とページ送りで構成しました。"
 techStack:
     - "astro"

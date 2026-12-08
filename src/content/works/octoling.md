@@ -1,7 +1,7 @@
 ---
 title: "octoling"
 category: "other"
-role: "Design / Development"
+role: "Concept / Design"
 description: "Inkling-2 Miniの文章部分を16 GBのGPU 1枚で動かす、RustとCUDA製の推論エンジン。"
 techStack:
     - "rust"

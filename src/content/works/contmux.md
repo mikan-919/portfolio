@@ -1,7 +1,7 @@
 ---
 title: "contmux"
 category: "other"
-role: "Design / Development"
+role: "Concept / Design"
 description: "並列AIエージェントの作業環境をコンテナ単位で隔離し、tmuxのように操作できるRust製TUI。"
 techStack:
     - "rust"

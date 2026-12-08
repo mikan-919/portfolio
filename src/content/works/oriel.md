@@ -1,7 +1,7 @@
 ---
 title: "Oriel"
 category: "web app"
-role: "Design / Development"
+role: "Concept / Design"
 description: "ローカルのCodexをブラウザーから操作し、GitHub IssueとLinearで開発を進めるツール。"
 techStack:
     - "rust"

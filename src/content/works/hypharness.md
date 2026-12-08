@@ -1,7 +1,7 @@
 ---
 title: "hypharness"
 category: "web app"
-role: "Design / Development"
+role: "Concept / Design"
 description: "最終目的を課題に分解し、複数のエージェントが分担して解きながら自身を改良するハーネス。"
 techStack:
     - "typescript"

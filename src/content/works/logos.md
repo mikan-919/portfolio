@@ -1,7 +1,7 @@
 ---
 title: "Logos"
 category: "other"
-role: "Product Design / Development"
+role: "Concept / Design"
 description: "Linear・GitHub・ローカルGit・AIエージェントに分散した作業情報を、根拠付きで結ぶローカルファーストなコンテキスト層。"
 techStack:
     - "typescript"

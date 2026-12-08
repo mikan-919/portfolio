@@ -1,7 +1,7 @@
 ---
 title: "shiro"
 category: "web app"
-role: "Design / Development"
+role: "Concept / Design"
 description: "複数のエージェントが非同期に会話へ参加する、Bun製のローカルAIチャット／コーディングエージェント。"
 techStack:
     - "typescript"

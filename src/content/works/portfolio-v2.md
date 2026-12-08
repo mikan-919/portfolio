@@ -1,8 +1,8 @@
 ---
 title: "ポートフォリオサイト v2"
 category: "web site"
-role: "Design / Development"
-description: "このサイトです。Swiss Style / Brutalismをテーマに、白紙・黒インク・赤アクセントの角丸なしレイアウトに全面刷新しました。"
+role: "Design / Direction"
+description: "旧バージョンのポートフォリオ。Swiss Style / Brutalismをテーマに、白紙・黒インク・赤アクセントの角丸なしレイアウトに全面刷新しました。"
 techStack:
     - "astro"
     - "solidjs"

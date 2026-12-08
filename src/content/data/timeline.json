@@ -21,25 +21,25 @@
     "id": "4",
     "date": "2026-07-22",
     "title": "irisout",
-    "desc": "JSXを手書き相当のVanilla JSへ変換する、ランタイムレスなコンパイラを公開。"
+    "desc": "JSXを手書き相当のVanilla JSへ変換する、ランタイムレスなコンパイラのアイデアを形にして公開。"
   },
   {
     "id": "5",
     "date": "2026-07-27",
     "title": "Rhodolite",
-    "desc": "関数を跨いで要求を伝播する独自言語をRustで開発。インタプリタとWasm生成まで実装。"
+    "desc": "関数を跨いで要求を伝播する独自言語を設計。RustでインタプリタとWasm生成まで動かしてみた。"
   },
   {
     "id": "6",
     "date": "2026-08-23",
     "title": "Agent Development Tools",
-    "desc": "contmux、Logos、dotagentsなど、AIエージェント開発を支えるツール群を制作。"
+    "desc": "contmux、Logos、dotagentsなど、AIエージェント周りの思いつきをツールとして試作。"
   },
   {
     "id": "7",
     "date": "2026-08-26",
     "title": "remarkdown",
-    "desc": "Markdownの構造を保ったままリアルタイム翻訳できる、左右分割エディタを開発。"
+    "desc": "Markdownの構造を保ったままリアルタイム翻訳できる、左右分割エディタを作成。"
   },
   {
     "id": "8",
@@ -51,19 +51,19 @@
     "id": "9",
     "date": "2026-10-05",
     "title": "Oriel",
-    "desc": "ローカルのCodexをブラウザーから操作し、GitHub IssueとLinearで開発を進めるツールをRustとCloudflare Workersで開発。"
+    "desc": "ローカルのCodexをブラウザーから操作し、GitHub IssueとLinearで進める仕組みをRustとCloudflare Workersで組んだ。"
   },
   {
     "id": "10",
     "date": "2026-10-15",
     "title": "hibana",
-    "desc": "依存型・Z3で証明する細分化型・代数的効果を持つ静的型付け言語をRustで開発。JavaScript・C・WebAssemblyのバックエンドを実装。"
+    "desc": "依存型・Z3で証明する細分化型・代数的効果を持つ静的型付け言語を設計。RustでJS・C・Wasmバックエンドまで試作。"
   },
   {
     "id": "11",
     "date": "2026-10-29",
     "title": "hypharness",
-    "desc": "最終目的を課題に分解し、複数のエージェントがDeLM方式で解いて自己改良するハーネスを開発。"
+    "desc": "最終目的を課題に分解し、複数のエージェントがDeLM方式で解いて自己改良するハーネスを試作。"
   },
   {
     "id": "12",
@@ -75,18 +75,18 @@
     "id": "13",
     "date": "2026-11-09",
     "title": "shiro",
-    "desc": "複数のエージェントが非同期に会話へ参加する、Bun製のローカルAIチャット／コーディングエージェントを開発。"
+    "desc": "複数のエージェントが非同期に会話へ参加する、Bun製のローカルAIチャット／コーディングエージェントを試作。"
   },
   {
     "id": "14",
     "date": "2026-11-20",
     "title": "hypharness Rebuild",
-    "desc": "hypharnessをGoで作り直し、GPU 1枚でLLMのアーキテクチャと学習法の研究を複数のエージェントが自動で進める構成に変更。"
+    "desc": "hypharnessをGoで作り直し、GPU 1枚でLLMのアーキテクチャと学習法の研究を複数のエージェントが自動で回す構成に変更。"
   },
   {
     "id": "15",
     "date": "2026-11-21",
     "title": "octoling",
-    "desc": "Inkling-2 Miniの文章部分を16 GBのGPU 1枚で動かす推論エンジンをRustとCUDAで開発。OpenAI互換APIと投機的デコードを実装。"
+    "desc": "Inkling-2 Miniの文章部分を16 GBのGPU 1枚で動かすRustとCUDA製の推論エンジンを試作。OpenAI互換APIと投機的デコードまで動かした。"
   }
 ]
