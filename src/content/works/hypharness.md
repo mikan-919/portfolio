@@ -25,4 +25,5 @@ isComingSoon: false
 課題をまたぐ層では、弱点発見・提案・回帰テスト・採用の周を回してハーネス自身のコードとプロンプトを改良する。
 ダッシュボードはirisoutで作った。
 
-2026年11月に開発を止めた。理由と、次に持っていく設計判断は[hypharnessを止めた](/blog/2026-11-13-hypharness/)に書いた。
+2026年11月にこの版の開発を止め、のちにGoでLLM研究向けに組み直した。
+止めた理由と次に持っていく設計判断は[hypharnessを止めた](/blog/2026-11-13-hypharness/)およびZennの記事「[複数のエージェントに課題を解かせ、自身も改良するハーネスを10日で止めた](https://zenn.dev/mikan_919/articles/hypharness-retrospective)」に書いた。

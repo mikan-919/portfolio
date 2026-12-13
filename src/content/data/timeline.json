@@ -88,5 +88,41 @@
     "date": "2026-11-21",
     "title": "octoling",
     "desc": "Inkling-2 Miniの文章部分を16 GBのGPU 1枚で動かすRustとCUDA製の推論エンジンを試作。OpenAI互換APIと投機的デコードまで動かした。"
+  },
+  {
+    "id": "16",
+    "date": "2026-11-29",
+    "title": "zrsh",
+    "desc": "POSIX.1-2024をベースに、罠になりやすい書き方の警告や安全構文を足したRust製シェルを試作。行エディタやジョブ制御まで動かした。"
+  },
+  {
+    "id": "17",
+    "date": "2026-12-02",
+    "title": "botness",
+    "desc": "Botごとに永続Dockerコンテナと1本のSQLite履歴を持たせて常駐させる実行基盤を設計。GPUIアプリとE2EE中継のPWAを組んだ。"
+  },
+  {
+    "id": "18",
+    "date": "2026-12-05",
+    "title": "qwenling",
+    "desc": "Qwen4-35B-A3Bを16 GBのGPU 1枚で動かすRustとCUDA製の推論エンジンを作成。DFly2下書き生成と関数呼び出しに対応して公開。"
+  },
+  {
+    "id": "19",
+    "date": "2026-12-06",
+    "title": "Project Galois",
+    "desc": "推論時の状態サイズを一定に保つ言語モデルの構造をRustと自作CUDAカーネルで検証。255Mモデルの学習まで通し、3本のプレプリントを公開。"
+  },
+  {
+    "id": "20",
+    "date": "2026-12-06",
+    "title": "localscale",
+    "desc": "ローカルの作業領域をクラウド上のAIエージェントへ渡すStreamable HTTP MCPサーバーを、Rustの標準ライブラリだけで組んで公開。"
+  },
+  {
+    "id": "21",
+    "date": "2026-12-08",
+    "title": "Pyris",
+    "desc": "Hono互換のTypeScriptアプリをRust（oxc）で静的解析し、ビルド時に単一のfetchハンドラへ落とすAOTコンパイラを作って公開。"
   }
 ]
