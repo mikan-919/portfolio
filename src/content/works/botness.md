@@ -25,3 +25,4 @@ isComingSoon: false
 
 手元の操作画面としてTUIとGPUI製のネイティブデスクトップアプリ（Linux / Windows）を用意した。
 外出先からも確認できるよう、Cloudflare Workers上のNoiseプロトコル（エンドツーエンド暗号化）リレー越しに承認や指示を送れるスマートフォン向けPWAも組んでいる。
+ホスト・コンテナ分離やUID降格などの物理境界設計は、Zenn Book「[コードを読まないままAIと開発して踏んだ地雷と、破綻させない外堀の作り方](https://zenn.dev/mikan_919/books/ai-dev-without-reading-code)」のチャプター09にもまとめている。

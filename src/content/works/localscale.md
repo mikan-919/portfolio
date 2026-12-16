@@ -23,3 +23,4 @@ HTTP/1.1のKeep-Alive接続、JSONパーサー、JSON-RPC 2.0のバッチ処理�
 
 エージェント向けのツールとして、ファイルの読み書きや複数箇所の同時編集・移動、`ripgrep`と連携した横断検索、タイムアウトやバックグラウンド実行に対応したコマンド実行を備える。
 公開範囲を絞るため、シンボリックリンクを辿ってワークスペースの外へ出るアクセスを弾く検査も入れている。
+実装の詳細はZennの記事「[外部依存ゼロのRust標準ライブラリだけでOAuth 2.1 + Tailscale内蔵MCPサーバー「Localscale」を作った](https://zenn.dev/mikan_919/articles/localscale-zero-dep-rust-mcp)」に、読み取り専用マウントや永続タスクを用いた境界設計はZenn Book「[コードを読まないままAIと開発して踏んだ地雷と、破綻させない外堀の作り方](https://zenn.dev/mikan_919/books/ai-dev-without-reading-code)」にまとめた。

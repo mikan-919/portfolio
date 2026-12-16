@@ -24,4 +24,4 @@ npmとGitHub Releasesに`v0.5.1`まで公開している。
 `hono/cors`や`secureHeaders`、`@hono/zod-validator`、自作ミドルウェアの融合に加え、`hono/jsx`と`jsxRenderer`の文字列結合への事前コンパイルや、複数ファイルに分かれた`app.route()`の平坦化に対応する。
 
 ViteとBunのプラグインとして組み込めるほか、静的に追いきれない動的なルート登録を見つけた場合は警告を出しつつ実行時のHonoへ逃がすようにした。
-変換の仕組みと計測結果はZennの記事「[Hono互換のアプリをRust（oxc）でAOTコンパイルする「Pyris」を作った](https://zenn.dev/mikan_919/articles/pyris-hono-aot-compiler)」にまとめている。
+変換の仕組みと計測結果はZennの記事「[Hono互換のアプリをRust（oxc）でAOTコンパイルする「Pyris」を作った](https://zenn.dev/mikan_919/articles/pyris-hono-aot-compiler)」に、実ソケット計測と上流差分テストによる品質保証の考え方はZenn Book「[コードを読まないままAIと開発して踏んだ地雷と、破綻させない外堀の作り方](https://zenn.dev/mikan_919/books/ai-dev-without-reading-code)」にまとめている。

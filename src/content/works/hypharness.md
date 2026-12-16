@@ -26,4 +26,4 @@ isComingSoon: false
 ダッシュボードはirisoutで作った。
 
 2026年11月にこの版の開発を止め、のちにGoでLLM研究向けに組み直した。
-止めた理由と次に持っていく設計判断は[hypharnessを止めた](/blog/2026-11-13-hypharness/)およびZennの記事「[複数のエージェントに課題を解かせ、自身も改良するハーネスを10日で止めた](https://zenn.dev/mikan_919/articles/hypharness-retrospective)」に書いた。
+止めた理由と次に持っていく設計判断は[hypharnessを止めた](/blog/2026-11-13-hypharness/)およびZennの記事「[複数のエージェントに課題を解かせ、自身も改良するハーネスを10日で止めた](https://zenn.dev/mikan_919/articles/hypharness-retrospective)」、さらに後続環境へ引き継いだ原則を含めてZenn Book「[コードを読まないままAIと開発して踏んだ地雷と、破綻させない外堀の作り方](https://zenn.dev/mikan_919/books/ai-dev-without-reading-code)」に書いた。

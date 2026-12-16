@@ -42,3 +42,4 @@ featured: true
 - 無料枠で止まったときの、処理ごとの読み取り行数の計測と、使用量の試算
 
 止まったことに気づいたのは自分で、Codexの使用量が残っているのにOrielが動かなくなったことがきっかけだった。原因の調査は、エージェントに任せた。
+このときの計測と計器設計の教訓は、Zennの記事「[Cloudflareの無料枠で止まった自作ツールを、Durable Objectsの読み取り行数を測って直した](https://zenn.dev/mikan_919/articles/oriel-durable-objects-cost)」およびZenn Book「[コードを読まないままAIと開発して踏んだ地雷と、破綻させない外堀の作り方](https://zenn.dev/mikan_919/books/ai-dev-without-reading-code)」にまとめている。

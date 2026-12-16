@@ -124,5 +124,11 @@
     "date": "2026-12-08",
     "title": "Pyris",
     "desc": "Hono互換のTypeScriptアプリをRust（oxc）で静的解析し、ビルド時に単一のfetchハンドラへ落とすAOTコンパイラを作って公開。"
+  },
+  {
+    "id": "22",
+    "date": "2026-12-15",
+    "title": "Zenn Book Publication",
+    "desc": "AIに実装を任せてコードを読まなくなった半年間の失敗ログと4つの外堀設計を、全10章の有料Zenn Bookとして公開。"
   }
 ]
