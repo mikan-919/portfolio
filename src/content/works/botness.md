@@ -11,7 +11,8 @@ tags:
     - "AI Agent"
     - "GPUI"
     - "Docker"
-githubVisibility: "private"
+github: "https://github.com/mikan-919/botness"
+githubVisibility: "public"
 date: 2026-12-02
 isComingSoon: false
 ---

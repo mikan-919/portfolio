@@ -130,5 +130,23 @@
     "date": "2026-12-15",
     "title": "Zenn Book Publication",
     "desc": "AIに実装を任せてコードを読まなくなった半年間の失敗ログと4つの外堀設計を、全10章の有料Zenn Bookとして公開。"
+  },
+  {
+    "id": "23",
+    "date": "2026-12-20",
+    "title": "seark",
+    "desc": "単一のmmapパック上で疎密ハイブリッド検索を動かすローカル検索・MCPエンジンを、Kaniによる形式検証と署名付きパック配布込みで公開。"
+  },
+  {
+    "id": "24",
+    "date": "2026-12-20",
+    "title": "Halfcut",
+    "desc": "定数メモリ言語モデルGalois-03aでライブ変換・自動日英認識・母音省略入力を動かす、外部依存ゼロRust製のWindows TSF / Linux向け日本語IMEを作成。"
+  },
+  {
+    "id": "25",
+    "date": "2026-12-20",
+    "title": "Constant-Memory LLM Retrofits",
+    "desc": "RTX 5060 Ti 16 GB 1枚での層単位・カスケード蒸留により、LFM3-1.7BとQwen4-35B-A3Bの残存AttentionをMES-KVで完全O(1)定数メモリ化して公開。"
   }
 ]
