@@ -15,7 +15,7 @@ date: 2026-12-20
 
 近年のハイブリッドLLMは、`LFM3-1.7B`なら24層中18層（畳み込み13層＋短窓SWA 5層）、`Qwen4-35B-A3B`なら40層中30層（Gated DeltaNet）が最初から定数メモリで動いている。それにもかかわらず、残された6〜10層のGlobal Attentionだけが長文で3 GiB〜20 GiBのKVキャッシュを食うため、16 GBのGPUでは長文脈で破綻していた。
 
-そこで既に`O(1)`の層とFFN / MoE重みはすべて凍結し、残存するGlobal Attention層だけを[MES-KV](https://doi.org/10.5281/zenodo.25060605)（直近の厳密循環リング＋重要度で入れ替える固定長エピソード記憶スロットバンク＋単一Softmax Union-LSE結合）へ置き換えた。蒸留にはクローズド商用LLMの合成データを一切使わず、公開オープンコーパスとローカルTeacher自身の順伝播出力のみを[RC-Muon](https://doi.org/10.5281/zenodo.25423793)で最適化している。
+そこで既に`O(1)`の層とFFN / MoE重みはすべて凍結し、残存するGlobal Attention層だけを[MES-KV](https://doi.org/10.5281/zenodo.25060605)（直近の厳密循環リング＋重要度で入れ替える固定長エピソード記憶スロットバンク＋単一Softmax Union-LSE結合）へ置き換えた。蒸留にはクローズド商用LLMの合成データを一切使わず、公開オープンコーパスとローカルTeacher自身の順伝播出力のみを[RC-Muon](https://doi.org/10.5281/zenodo.25423793)で最適化しており、数理定式化と実験詳細は[テクニカルレポート（Zenodo）](https://doi.org/10.5281/zenodo.25472883)として公開している。
 
 ## 計測結果の要点
 

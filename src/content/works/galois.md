@@ -23,4 +23,4 @@ isComingSoon: false
 3つ目の[ICENet](https://doi.org/10.5281/zenodo.25142663)ではトークナイザを外し、UTF-8の状態機械と局所的な情報量（予測の驚き度）でバイト列を動的に束ねて不要なTrunk計算を飛ばすバイト単位モデルを、4つ目の[RC-Muon](https://doi.org/10.5281/zenodo.25423793)では`NorMuon`の正規化で消えるバッチ内の実効データ量を2D追加VRAMなしで補正するオプティマイザを組んでいる。
 
 これらを合わせた255Mパラメータの`Galois-01`系統合モデル（`ICENet v2 × MES-MoE`）では、約18.8 MiBの一定状態のまま日本語・英語・コードの継続事前学習とオープンデータによる対話SFTまで通し、約485〜580 B/sのストリーミング生成とチャンク境界の再同期を確認した。
-また既存のオープンウェイトモデルへの後付け移植として、`LiquidAI/LFM3-1.7B`に残る6層のFull-AttentionをRTX 5060 Ti 1枚で層単位蒸留した完全定数メモリ版[LFM3-1.7B-MES-KV](https://huggingface.co/mikan-919/LFM3-1.7B-MES-KV)と、`galois lfm`推論CLI・OpenAI互換サーバーも公開している（状態サイズ75.4〜90.1 MiB一定・256K文脈比34.1倍削減、5軸評価で劣化なし）。
+また既存のオープンウェイトモデルへの後付け移植として、`LiquidAI/LFM3-1.7B`に残る6層のFull-AttentionをRTX 5060 Ti 1枚で層単位蒸留した完全定数メモリ版[LFM3-1.7B-MES-KV](https://huggingface.co/mikan-919/LFM3-1.7B-MES-KV)と、`galois lfm`推論CLI・OpenAI互換サーバー、[テクニカルレポート](https://doi.org/10.5281/zenodo.25472883)も公開している（状態サイズ75.4〜90.1 MiB一定・256K文脈比34.1倍削減、5軸評価で劣化なし）。
