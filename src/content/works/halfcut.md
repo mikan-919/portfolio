@@ -9,7 +9,7 @@ tags:
     - "IME"
     - "LLM"
     - "Windows TSF"
-github: "https://github.com/mikan-919/Halfcut"
+github: "https://github.com/mikan-919/halfcut"
 githubVisibility: "public"
 date: 2026-12-20
 isComingSoon: false
